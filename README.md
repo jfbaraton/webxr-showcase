@@ -11,7 +11,7 @@ npm install
 npm start
 ```
 
-Open http://localhost:3000 for a desktop preview. WASD moves, left/right arrows turn, and Space serves the ball. WebXR requires a secure context: localhost works for a desktop browser, but a Quest accessing another machine needs HTTPS.
+Copy `.env.example` to `.env` and set `PORT` to choose the listening port. The `.env` value overrides an existing `PORT` environment variable; without either, the default is 3000. Open http://localhost:3000 for a desktop preview. WASD moves, left/right arrows turn, and Space serves the ball. WebXR requires a secure context: localhost works for a desktop browser, but a Quest accessing another machine needs HTTPS.
 
 ## Deploy
 
@@ -24,3 +24,4 @@ Copy the project to your server, install Node.js 20 or newer, run `npm install -
 3. Check that the ball bounces on sand, contacts the net and player, and responds to hand movement. If Enter VR is unavailable, check HTTPS, browser WebXR support, and headset permissions.
 
 This is a lightweight arcade simulation, not a full volleyball rules engine. Fast-moving objects may occasionally pass through colliders.
+
